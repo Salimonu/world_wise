@@ -44,7 +44,7 @@ function Map() {
     <div className={styles.mapContainer}>
       {!geoLocationPosition && (
         <Button type="position" onClick={getPosition}>
-          {isLoadingPosition ? 'Loading...' : 'Get my position'}
+          {isLoadingPosition ? 'Loading...' : 'Get my location'}
         </Button>
       )}
       <MapContainer

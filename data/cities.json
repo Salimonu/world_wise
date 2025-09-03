@@ -10,43 +10,79 @@
         "lat": 38.727881642324164,
         "lng": -9.140900099907554
       },
-      "id": 73930385
+      "id": "73930385"
     },
     {
-      "cityName": "Madrid",
-      "country": "Spain",
-      "emoji": "🏳️‍⚧️",
-      "date": "2027-07-15T08:22:53.976Z",
-      "notes": "",
+      "id": "3ad4",
+      "cityName": "Ogbomoso",
+      "country": "",
+      "emoji": "🇳🇬",
+      "date": "2025-09-01T18:34:55.665Z",
+      "notes": "Amazing Trip!",
       "position": {
-        "lat": 40.46635901755316,
-        "lng": -3.7133789062500004
-      },
-      "id": 17806751
+        "lat": "8.148961683761335",
+        "lng": "4.321746826171876"
+      }
     },
     {
-      "cityName": "Berlin",
-      "country": "Germany",
-      "emoji": "⛳",
-      "date": "2027-02-12T09:24:11.863Z",
-      "notes": "Amazing 😃",
-      "position": {
-        "lat": 52.53586782505711,
-        "lng": 13.376933665713324
-      },
-      "id": 98443197
-    },
-    {
+      "id": "8229",
       "cityName": "Iwo",
-      "country": "Nigeria",
-      "emoji": "🌴",
-      "date": "2025-02-12T09:24:11.863Z",
-      "notes": "My Hometown 🏡",
+      "country": "",
+      "emoji": "🇳🇬",
+      "date": "2025-09-02T18:37:34.235Z",
+      "notes": "My Hometown.",
       "position": {
-        "lat": 7.629209,
-        "lng": 4.187218
-      },
-      "id": 54243197
+        "lat": "7.709630780244353",
+        "lng": "4.136352539062501"
+      }
+    },
+    {
+      "id": "0e8d",
+      "cityName": "Oyo",
+      "country": "",
+      "emoji": "🇳🇬",
+      "date": "2025-09-02T18:38:23.441Z",
+      "notes": "Amazing trip!",
+      "position": {
+        "lat": "7.653831138581338",
+        "lng": "3.9221191406250004"
+      }
+    },
+    {
+      "id": "4559",
+      "cityName": "Asa",
+      "country": "",
+      "emoji": "🇳🇬",
+      "date": "2025-09-03T16:47:44.991Z",
+      "notes": "Amazing Trip!",
+      "position": {
+        "lat": "8.640764905085144",
+        "lng": "4.239349365234376"
+      }
+    },
+    {
+      "id": "9397",
+      "cityName": "Ile-Ife",
+      "country": "",
+      "emoji": "🇳🇬",
+      "date": "2025-09-03T16:48:23.389Z",
+      "notes": "Inside Oncology day Ward.",
+      "position": {
+        "lat": "7.489111760186691",
+        "lng": "4.577178955078126"
+      }
+    },
+    {
+      "id": "e5ad",
+      "cityName": "Ilesa",
+      "country": "",
+      "emoji": "🇳🇬",
+      "date": "2025-09-03T17:23:04.040Z",
+      "notes": "Good!",
+      "position": {
+        "lat": "7.629331424712835",
+        "lng": "4.768066406250001"
+      }
     }
   ]
 }
